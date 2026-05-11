@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Discat Guard のプライバシーポリシー" />
+    <title>プライバシーポリシー | Discat Guard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a3042'/%3E%3Cpath d='M16 31c0-9 7-16 16-16s16 7 16 16v5c0 7-7 13-16 13s-16-6-16-13v-5Z' fill='%2370e4ff'/%3E%3Cpath d='M25 31h14M26 38h12' stroke='%23041824' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./legal.css" />
+  </head>
+  <body>
+    <main class="document-shell">
+      <header class="document-header">
+        <p class="service-name">Discat Guard</p>
+        <nav aria-label="関連ページ">
+          <a href="./index.html">利用規約</a>
+          <a aria-current="page" href="./privacy.html">プライバシーポリシー</a>
+        </nav>
+      </header>
+
+      <article class="document-card">
+        <header class="document-title">
+          <p>Privacy Policy</p>
+          <h1>プライバシーポリシー</h1>
+          <span>最終更新日: 2026年5月11日</span>
+        </header>
+
+        <section class="notice-section">
+          <p>
+            公開前に、運営者名、問い合わせ先、ログ保存期間、導入先サーバーごとの追加ルールを必ず確認してください。
+            本文は Discat Guard の現在の実装に合わせたひな形であり、個別の法務確認を代替するものではありません。
+          </p>
+        </section>
+
+        <section>
+          <h2>1. 取得する情報</h2>
+          <p>本BOTは、Discord APIを通じて、サーバーの安全管理に必要な範囲で以下の情報を取得・記録することがあります。</p>
+          <ul>
+            <li>サーバー情報: サーバーID、サーバー名、メンバー数、所有者ID、作成日時、BOT参加日時。</li>
+            <li>ユーザー情報: ユーザーID、ユーザー名、表示名、BOTアカウントかどうか。</li>
+            <li>チャンネル情報: チャンネルID、チャンネル名、種類、カテゴリID。</li>
+            <li>ロール情報: ロールID、ロール名、位置、権限、管理対象かどうか、メンション可能かどうか。</li>
+            <li>招待情報: 招待コード、作成者、対象チャンネル、有効期限、最大使用回数、一時招待かどうか。</li>
+            <li>セキュリティイベント: 参加、退出、BAN、BAN解除、チャンネル変更、ロール変更、サーバー設定変更、Webhook更新、メッセージ削除、疑わしいメッセージの検知結果。</li>
+            <li>疑わしいメッセージの検知情報: メッセージID、チャンネル、検知理由、メンション数、URL数、Discord招待リンク数。</li>
+            <li>稼働状態: BOT名、オンライン状態、起動時刻、更新時刻、稼働秒数、遅延、参加サーバー数、メンバー数。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. メッセージ本文の取り扱い</h2>
+          <p>
+            本BOTは、既定設定ではメッセージ本文そのものをログへ保存しません。
+            ただし、管理者が本文プレビュー保存を明示的に有効化した場合、疑わしいメッセージについて設定された文字数の範囲で本文の一部を記録することがあります。
+          </p>
+        </section>
+
+        <section>
+          <h2>3. 利用目的</h2>
+          <ul>
+            <li>Discordサーバー内の不審な行動、荒らし、招待リンク投稿、大量メンション、URL過多投稿などを把握するため。</li>
+            <li>サーバー管理者がセキュリティイベントを確認し、必要な管理対応を行うため。</li>
+            <li>BOTの稼働状態、接続状況、遅延、参加サーバー数を確認するため。</li>
+            <li>不具合調査、設定改善、監査確認、再発防止のため。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. 保存場所と管理</h2>
+          <p>
+            本BOTのログは、サービスの提供と安全管理に必要な範囲で、運営者が管理する環境に保存されます。
+            ログへアクセスできる範囲は、運営者および正当な管理権限を持つ担当者に限定します。
+          </p>
+        </section>
+
+        <section>
+          <h2>5. 第三者提供</h2>
+          <p>
+            運営者は、法令に基づく場合、ユーザー本人またはサーバー管理者の同意がある場合、サーバーの安全確保に必要な範囲で関係者へ共有する場合を除き、取得した情報を第三者へ提供しません。
+            ただし、本BOTはDiscord上で動作するため、Discordによる情報の取り扱いにはDiscordのプライバシーポリシーが適用されます。
+          </p>
+        </section>
+
+        <section>
+          <h2>6. 保存期間と削除</h2>
+          <p>
+            ログは、利用目的の達成に必要な期間保存されます。
+            保存期間は運営者または導入先サーバーの管理者が定め、不要となった情報は合理的な範囲で削除または匿名化します。
+            ユーザーまたはサーバー管理者から開示、訂正、削除、利用停止等の相談があった場合、本人確認および権限確認を行ったうえで、合理的な範囲で対応します。
+          </p>
+        </section>
+
+        <section>
+          <h2>7. 安全管理</h2>
+          <p>
+            運営者は、BOTトークン、ログファイル、設定情報への不正アクセス、漏えい、滅失、き損を防止するため、アクセス権限の制限、不要ログの削除、設定ファイルの非公開管理など、必要かつ適切な安全管理措置を講じます。
+          </p>
+        </section>
+
+        <section>
+          <h2>8. 外部サービス</h2>
+          <p>
+            本BOTはDiscord APIを利用します。Discordのサービス上で処理される情報については、Discordの利用規約、プライバシーポリシー、Developer Terms等が適用されます。
+          </p>
+          <ul>
+            <li><a href="https://discord.com/terms" rel="noopener noreferrer">Discord Terms of Service</a></li>
+            <li><a href="https://discord.com/privacy-policy" rel="noopener noreferrer">Discord Privacy Policy</a></li>
+            <li><a href="https://discord.com/guidelines" rel="noopener noreferrer">Discord Community Guidelines</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>9. お問い合わせ</h2>
+          <p>
+            本BOTの利用、ログ、削除依頼、権限設定、ポリシーに関するお問い合わせは、導入先Discordサーバーの管理者またはDiscat Guardの運営者までご連絡ください。
+            Discat Guardの運営者へのお問い合わせは、<a href="https://discord.gg/Jutf9VZjaQ" rel="noopener noreferrer">公式Discordサーバー</a>で受け付けています。
+          </p>
+        </section>
+
+        <section>
+          <h2>10. ポリシーの変更</h2>
+          <p>
+            運営者は、法令、Discord APIの仕様、本BOTの機能変更、運用方針の変更に応じて、本ポリシーを改定することがあります。
+            重要な変更がある場合は、合理的な方法で告知します。
+          </p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
